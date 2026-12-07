@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>addappt.studio</title>
+<meta name="description" content="Estudio de aplicaciones. Sitio en construcción.">
+
+<!-- While there is nothing here worth finding, keep it out of search
+     results: a placeholder that gets indexed is the version Google shows
+     for weeks afterwards. Delete this line when the real site goes up. -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- How the link looks when it is shared in WhatsApp or a message.
+     No og:image yet: a broken or empty preview image looks worse than
+     none, so that waits for a real one. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="addappt.studio">
+<meta property="og:description" content="Estudio de aplicaciones. Sitio en construcción.">
+<meta property="og:url" content="https://addappt.studio/">
+<meta property="og:locale" content="es_MX">
+
+<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+
+<!-- The mark, inline: one fewer request and no 404 in the console. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235B5BD6'/%3E%3Cpath d='M16 9v14M9 16h14' stroke='white' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<style>
+  /* One accent, quiet neutrals, the phone's own font: nothing to download,
+     so the page is on screen before a spinner would have appeared. */
+  :root {
+    color-scheme: light dark;
+    --paper:  #FAFAF9;
+    --ink:    #16161A;
+    --ink-2:  #5C5C66;
+    --ink-3:  #8A8A95;
+    --rule:   #E4E4E2;
+    --accent: #5B5BD6;
+    --card:   #FFFFFF;
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:  #121214;
+      --ink:    #F2F2F4;
+      --ink-2:  #A0A0AC;
+      --ink-3:  #70707C;
+      --rule:   #28282E;
+      --accent: #8A8AF0;
+      --card:   #1A1A1E;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    /* viewport-fit=cover above lets the page use the whole screen; these
+       keep the content clear of the notch and the home bar. */
+    padding: calc(28px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .mark {
+    width: 60px; height: 60px;
+    border-radius: 16px;
+    background: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 28px rgba(91, 91, 214, 0.28);
+  }
+  .mark svg { width: 28px; height: 28px; display: block; }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(30px, 8vw, 44px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+  }
+  h1 .dot { color: var(--accent); }
+
+  .lead {
+    margin: 10px 0 0;
+    max-width: 30ch;
+    color: var(--ink-2);
+    font-size: 17px;
+  }
+
+  /* "En construcción", said once and quietly. */
+  .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 26px;
+    padding: 8px 16px 8px 13px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink-2);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .status .pulse {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1;   transform: scale(1); }
+    50%      { opacity: 0.4; transform: scale(0.82); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .status .pulse { animation: none; }
+  }
+
+  footer {
+    text-align: center;
+    color: var(--ink-3);
+    font-size: 13px;
+    padding-top: 24px;
+  }
+  footer a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
+  footer a:hover { color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<main>
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"/>
+    </svg>
+  </div>
+
+  <h1>addappt<span class="dot">.</span>studio</h1>
+  <p class="lead">Estudio de aplicaciones.</p>
+
+  <p class="status">
+    <span class="pulse" aria-hidden="true"></span>
+    <span>Sitio en construcción</span>
+  </p>
+</main>
+
+<footer>
+  <!-- Uncomment once the mailbox exists, so the address on the page is
+       one that actually receives mail:
+  <p><a href="mailto:hola@addappt.studio">hola@addappt.studio</a></p>
+  -->
+  <p>&copy; 2026 addappt.studio</p>
+</footer>
+
+</body>
+</html>

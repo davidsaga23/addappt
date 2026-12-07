@@ -1,0 +1,11 @@
+# Never commit anything with credentials in it.
+config.php
+.env
+.env.*
+*.pem
+*.key
+
+# OS noise
+.DS_Store
+Thumbs.db
+*~

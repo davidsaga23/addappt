@@ -1,0 +1,4 @@
+# Nothing worth indexing yet. When the real site goes up, replace this
+# with "Allow: /" and remove the noindex meta tag from index.html.
+User-agent: *
+Disallow: /
