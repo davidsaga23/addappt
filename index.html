@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <title>addappt.studio</title>
-<meta name="description" content="Estudio de aplicaciones. Sitio en construcción.">
+<meta name="description" content="Adaptando soluciones con IA. Sitio en construcción.">
 
 <!-- While there is nothing here worth finding, keep it out of search
      results: a placeholder that gets indexed is the version Google shows
@@ -17,7 +17,7 @@
      none, so that waits for a real one. -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="addappt.studio">
-<meta property="og:description" content="Estudio de aplicaciones. Sitio en construcción.">
+<meta property="og:description" content="Adaptando soluciones con IA. Sitio en construcción.">
 <meta property="og:url" content="https://addappt.studio/">
 <meta property="og:locale" content="es_MX">
 
@@ -30,6 +30,18 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 <style>
+  /* The wordmark's own font, subset to the six letters of "addappt"
+     (a d p t) and inlined: 1.1 KB, no second request, and no flash of
+     the fallback before it arrives. Plus Jakarta Sans, SIL OFL. */
+  @font-face {
+    font-family: 'Addappt Wordmark';
+    font-style: normal;
+    font-weight: 800;
+    font-display: block;
+    src: url(data:font/woff2;base64,d09GMgABAAAAAARkABAAAAAACGQAAAQHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgQ4cKAZgP1NUQVREAFQRCAqEAIM3Cw4AATYCJAMYBCAFhTwHIAwHG/cGyAQe+Jyr95O0hWRcghcmmEtRDSNadr1lRU9ifnKtrPpdPP//MV/XNB1g2sCnshfLu7Zo7cad6XBA0ZhJkZ//+WL0H+W2bHYr9bVjhYWHlYwANhDZJIQPiroGVCJJQSqrqGtj06zLnLesKDqqf0XczNjyPCEjAWkFiRCEQyIBVVJBFjI2igbW7y5ZBTJQSryD6gLkwCDdiCCaaO427Kluhrh+6YysU/kkj9Tl62v7IWIAp6iyFTbj1rBVxNCpyxNtjbWNPI+OqWyywq0C2xYxqiOueSK2cOkXB/QbpA/mgB2KERl1bGLSFLK9dcp0zQoNwQ4UlEsSG2wKIYQq6wwrbJDXYwzuHQpFBsD7blPQcTHKIuYDVV/ssH6wbrFusq6xrtytmr2AsCw2O2BXmFarOszbDQGEQXExmyR8RVEUJX7nlp1bDgyKzZhiM/Pwx+2eQECsBYOdnbTd8QzuZzXvW48Lsfau6nn7QMfNwaDm9fuRVJH5wNs+l+Y3mtcf75Q1RRV7H/B1eN8LirXAu6rH58NtJbXbNPY9vOaI2+dTPYGEI1KvButtmXdcnoAQqnj8OSE0NFTcDz6ree/ezbVP5N5WEVLhaHlf/xP4Ssttj4qvSE6IrehILAq9a9+8d89vB/bv7T0Qde7HsMsPh8Y53/roWNZ/5cWuiJzyqeScrtzJ9a6dKzdV7iJTazpTW7XW2FTtPlPbkNdn3DOXe/1v66NfPj3ojLoo1h9eahjhpf7Y2KLoiBLDiCgtiiLjtV/XJ9+5p8/IazhTW+1uaqxaO1PblDXgfO2scWlJ3G8RpYYRUfJ7nPOH8FLDCC/9gXzbyOz00Gd959ni3ohzXn/afZ77gwNpVx12bL3y3DetALzIS9K2+B+//fTU4Oa830Jk+efA/8Wjxh5709d3X9Nn1f3/l+0Km9zBLh4iKKVQx/vKqvuv3HaFILaDXXKTJ1USJt0KqZniTrbxBNlkdkZx0IdtDRWkfQPXjxYl1HW9LIZzoSBDGEKJTeKQUKaKQK0yL7SRww1COylMMzbxSUsRMhtw2kKVbewSamxAxcE5aGGBOVzMU40Z/MYsU4xQznFMlnFRwgKzjNLJGFNMMIkJuSaLrJBDYhC/wgjLTH1MPlZIyH8+xSwJLLDMBIk0UkEdTcyyygo1uJixYJkKWmmbrRBPx+yA5Z0eX2AenRQSSCKTZHKZYByTBVTuCr0kkUC205pKEv32YrfRSC2N5JIzWwITrDKLVK2tp4cmPZSnJ5aywCIn2KHc4YeAJJi/ThuTjKHvu62JZRaYZoyRHRzFrBoCc4zn6juN4phgKk9cZZgERswMiZxpZ8L5mJxgkTESWYHY3yqKO1ljOKninxHWhY8olwEAAAA=) format('woff2');
+    unicode-range: U+61, U+64, U+70, U+74;
+  }
+
   /* One accent, quiet neutrals, the phone's own font: nothing to download,
      so the page is on screen before a spinner would have appeared. */
   :root {
@@ -88,36 +100,40 @@
     gap: 6px;
   }
 
-  /* The monogram carries its own colour, so it needs no tile behind it. */
-  .mark {
-    width: clamp(78px, 20vw, 104px);
-    height: clamp(78px, 20vw, 104px);
-    margin-bottom: 20px;
+  /* The full lockup: monogram and wordmark side by side, the way the
+     brand sheet draws it. One font-size drives both, so the proportion
+     between them holds at every screen width. */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.16em;
+    font-size: clamp(32px, 8.4vw, 52px);
+    margin: 0;
+    line-height: 1;
+  }
+  .logo .mark {
+    width: 1.52em;
+    height: 1.52em;
+    flex: none;
     display: block;
   }
+  .logo .word {
+    font-family: 'Addappt Wordmark', 'Plus Jakarta Sans', 'Outfit', 'Montserrat', var(--font);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+  }
+  .logo .w1 { color: var(--word-1); }
+  .logo .w2 { color: var(--word-2); }
   .mark .on-dark { display: none; }
   @media (prefers-color-scheme: dark) {
     .mark .on-light { display: none; }
     .mark .on-dark  { display: inline; }
   }
 
-  /* The brand sheet's own stack. Nothing is downloaded: if the visitor
-     happens to have Plus Jakarta Sans the wordmark is exact, and if not
-     it falls back through to the system font, which is close in spirit. */
-  h1 {
-    margin: 0;
-    font-family: 'Plus Jakarta Sans', 'Outfit', 'Montserrat', var(--font);
-    font-size: clamp(32px, 8.5vw, 48px);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1.05;
-  }
-  h1 .w1  { color: var(--word-1); }
-  h1 .w2  { color: var(--word-2); }
-  h1 .tld { color: var(--ink-3); font-weight: 600; }
+
 
   .lead {
-    margin: 10px 0 0;
+    margin: 18px 0 0;
     max-width: 30ch;
     color: var(--ink-2);
     font-size: 17px;
@@ -167,7 +183,8 @@
   <!-- The monogram, inline so the page stays a single request and so the
        light/dark swap is driven by the page's own CSS. Same paths and
        gradients as favicon.svg, which came from the brand sheet. -->
-  <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="addappt">
+  <h1 class="logo">
+  <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
     <defs>
       <linearGradient id="mkStem" x1="0%" y1="0%" x2="0%" y2="100%">
         <stop offset="0%" stop-color="#334DBB"/><stop offset="48%" stop-color="#08246E"/>
@@ -203,10 +220,9 @@
         <path fill-rule="evenodd" fill="#FFFFFF" fill-opacity="0.80" d="M 27.5 -45.5 A 45.5 45.5 0 1 0 27.5 45.5 A 45.5 45.5 0 1 0 27.5 -45.5 Z M 27.5 -26.5 A 26.5 26.5 0 1 1 27.5 26.5 A 26.5 26.5 0 1 1 27.5 -26.5 Z"/>
       </g>
     </g>
-  </svg>
-
-  <h1><span class="w1">add</span><span class="w2">appt</span><span class="tld">.studio</span></h1>
-  <p class="lead">Estudio de aplicaciones.</p>
+  </svg><span class="word"><span class="w1">add</span><span class="w2">appt</span></span>
+  </h1>
+  <p class="lead">Adaptando soluciones con IA</p>
 
   <p class="status">
     <span class="pulse" aria-hidden="true"></span>
