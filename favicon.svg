@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="addappt">
+  <title>addappt</title>
+  <!-- The interlocking "dp" monogram on its own, no wordmark.
+       Drawn in the brand sheet's own coordinates (x -73..73, y -80..80)
+       and scaled to fit a square, so it stays identical to the master art.
+
+       Two versions, swapped by the browser's colour scheme: the gradient
+       mark for light tab bars, a flat white one for dark, where deep blue
+       on near-black is barely a shape. -->
+  <style>
+    .dark { display: none }
+    @media (prefers-color-scheme: dark) {
+      .light { display: none }
+      .dark  { display: inline }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="fvStem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334DBB"/>
+      <stop offset="48%" stop-color="#08246E"/>
+      <stop offset="68%" stop-color="#5132BC"/>
+      <stop offset="100%" stop-color="#6938DF"/>
+    </linearGradient>
+    <linearGradient id="fvD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A3594"/>
+      <stop offset="55%" stop-color="#08246E"/>
+      <stop offset="100%" stop-color="#2C3789"/>
+    </linearGradient>
+    <linearGradient id="fvP" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#6896F6"/>
+      <stop offset="35%" stop-color="#5862E8"/>
+      <stop offset="75%" stop-color="#5132BC"/>
+      <stop offset="100%" stop-color="#4831C0"/>
+    </linearGradient>
+    <linearGradient id="fvShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#040E38" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#040E38" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fvTop"><rect x="-25" y="-52" width="52" height="32"/></clipPath>
+    <clipPath id="fvBot"><rect x="-25" y="20" width="52" height="32"/></clipPath>
+  </defs>
+
+  <g transform="translate(50 50) scale(0.58)">
+    <g class="light">
+      <path d="M -16 -62 C -16 -72 -6 -78 2 -80 L 2 62 C 2 72 -8 78 -16 80 Z" fill="url(#fvStem)"/>
+      <path fill-rule="evenodd" fill="url(#fvD)" d="M -27.5 -45.5 A 45.5 45.5 0 1 0 -27.5 45.5 A 45.5 45.5 0 1 0 -27.5 -45.5 Z M -27.5 -26.5 A 26.5 26.5 0 1 1 -27.5 26.5 A 26.5 26.5 0 1 1 -27.5 -26.5 Z"/>
+      <path fill-rule="evenodd" fill="url(#fvP)" d="M 27.5 -45.5 A 45.5 45.5 0 1 0 27.5 45.5 A 45.5 45.5 0 1 0 27.5 -45.5 Z M 27.5 -26.5 A 26.5 26.5 0 1 1 27.5 26.5 A 26.5 26.5 0 1 1 27.5 -26.5 Z"/>
+      <path fill-rule="evenodd" fill="url(#fvD)" clip-path="url(#fvBot)" d="M -27.5 -45.5 A 45.5 45.5 0 1 0 -27.5 45.5 A 45.5 45.5 0 1 0 -27.5 -45.5 Z M -27.5 -26.5 A 26.5 26.5 0 1 1 -27.5 26.5 A 26.5 26.5 0 1 1 -27.5 -26.5 Z"/>
+      <rect x="6" y="22" width="12" height="24" fill="url(#fvShadow)" clip-path="url(#fvBot)"/>
+      <path fill-rule="evenodd" fill="url(#fvP)" clip-path="url(#fvTop)" d="M 27.5 -45.5 A 45.5 45.5 0 1 0 27.5 45.5 A 45.5 45.5 0 1 0 27.5 -45.5 Z M 27.5 -26.5 A 26.5 26.5 0 1 1 27.5 26.5 A 26.5 26.5 0 1 1 27.5 -26.5 Z"/>
+    </g>
+    <g class="dark">
+      <path d="M -16 -62 C -16 -72 -6 -78 2 -80 L 2 62 C 2 72 -8 78 -16 80 Z" fill="#FFFFFF"/>
+      <path fill-rule="evenodd" fill="#FFFFFF" fill-opacity="0.92" d="M -27.5 -45.5 A 45.5 45.5 0 1 0 -27.5 45.5 A 45.5 45.5 0 1 0 -27.5 -45.5 Z M -27.5 -26.5 A 26.5 26.5 0 1 1 -27.5 26.5 A 26.5 26.5 0 1 1 -27.5 -26.5 Z"/>
+      <path fill-rule="evenodd" fill="#FFFFFF" fill-opacity="0.80" d="M 27.5 -45.5 A 45.5 45.5 0 1 0 27.5 45.5 A 45.5 45.5 0 1 0 27.5 -45.5 Z M 27.5 -26.5 A 26.5 26.5 0 1 1 27.5 26.5 A 26.5 26.5 0 1 1 27.5 -26.5 Z"/>
+    </g>
+  </g>
+</svg>
